@@ -1,0 +1,14 @@
+# Binaries
+git-why
+bin/
+dist/
+
+# Coverage & test artifacts
+coverage.out
+*.test
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
